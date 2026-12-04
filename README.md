@@ -84,7 +84,7 @@ Performance & System Optimization
 <div align="center">
 
 <a href="https://github.com/Im-XerifeDev"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://xerifecloud.online"><img src="https://img.shields.io/badge/Website-007BFF?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="xerifestore.com"><img src="https://img.shields.io/badge/Website-007BFF?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 
 </div>
 

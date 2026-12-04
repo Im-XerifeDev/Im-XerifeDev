@@ -26,7 +26,7 @@
 
 ---
 
-## 📂 Meus Projetos
+## 📂 Projetos
 
 <div align="center">
 
@@ -67,15 +67,18 @@ Performance & System Optimization
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Im-XerifeDev&show_icons=true&theme=github_dark&hide_border=true&title_color=00BFFF&icon_color=00BFFF"/>
+<img src="https://img.shields.io/github/followers/Im-XerifeDev?style=for-the-badge&color=007BFF&logo=github&label=Followers"/>
 
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Im-XerifeDev&layout=compact&theme=github_dark&hide_border=true&title_color=00BFFF"/>
+<img src="https://img.shields.io/github/stars/Im-XerifeDev?style=for-the-badge&color=007BFF&logo=github&label=Stars"/>
 
 <br><br>
 
 <img width="90%" src="https://streak-stats.demolab.com?user=Im-XerifeDev&theme=github-dark-blue&hide_border=true"/>
 
 </div>
+
+---
+
 
 ---
 
